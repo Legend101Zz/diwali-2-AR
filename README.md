@@ -13,3 +13,6 @@
 - Trace the environment variable so the old behaviour stays reachable behind the same flag.
 - Guard the pagination cursor so the cost is paid once instead of once per page.
 - Guard the lint rule so the cost is paid once instead of once per page.
+
+### 2026-05-28
+- Guard the null check so the message is written once and read by everyone.
