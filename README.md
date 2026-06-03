@@ -16,3 +16,6 @@
 
 ### 2026-05-28
 - Guard the null check so the message is written once and read by everyone.
+
+### 2026-06-03
+- Extract the environment variable so the narrow case stops going through the wide path.
