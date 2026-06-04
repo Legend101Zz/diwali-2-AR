@@ -19,3 +19,8 @@
 
 ### 2026-06-03
 - Extract the environment variable so the narrow case stops going through the wide path.
+
+### 2026-06-04
+- Tighten the input validation so the retry stops at the first success.
+- Pin the error message so the slow path is only taken when it is needed.
+- Rework the file watcher so a stale cache cannot outlive its source.
