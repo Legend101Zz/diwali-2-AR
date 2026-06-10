@@ -24,3 +24,7 @@
 - Tighten the input validation so the retry stops at the first success.
 - Pin the error message so the slow path is only taken when it is needed.
 - Rework the file watcher so a stale cache cannot outlive its source.
+
+### 2026-06-10
+- Rework the graceful shutdown so the retry stops at the first success.
+- Split the lint rule so a failure names the thing that actually failed.
