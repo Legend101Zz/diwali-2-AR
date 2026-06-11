@@ -28,3 +28,6 @@
 ### 2026-06-10
 - Rework the graceful shutdown so the retry stops at the first success.
 - Split the lint rule so a failure names the thing that actually failed.
+
+### 2026-06-11
+- Fix the graceful shutdown so a stale cache cannot outlive its source.
